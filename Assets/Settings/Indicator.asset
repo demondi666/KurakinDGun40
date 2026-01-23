@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1f3d7a623ad477d857fb2e28b21a585, type: 3}
+  m_Name: Indicator
+  m_EditorClassIdentifier: 
+  <Settings>k__BackingField:
+  - Mult: 1
+    Text: Hmm!
+    Clip: {fileID: 7400000, guid: 2cc587680b1c2de458308b50a870cfc9, type: 2}
+  - Mult: 2
+    Text: Wow!
+    Clip: {fileID: 7400000, guid: e34ea2ae3cc668445bcad489fdad744b, type: 2}
+  - Mult: 3
+    Text: Ehhh!!
+    Clip: {fileID: 7400000, guid: 5eaa3d7a1809f9744bf70973714f3f9d, type: 2}
+  - Mult: 4
+    Text: Greate
+    Clip: {fileID: 7400000, guid: 11b5392f898b8b34a9ee63b9e2547cdd, type: 2}
+  - Mult: 5
+    Text: Impossible!!!
+    Clip: {fileID: 7400000, guid: 988f3aa14760c7440b321623ac4e28ba, type: 2}
+  - Mult: 6
+    Text: Carnage!!!
+    Clip: {fileID: 7400000, guid: f7654a615ef6ce74e8a171574a46d2f0, type: 2}

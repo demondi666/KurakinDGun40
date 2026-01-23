@@ -142,7 +142,7 @@ public partial class @TankControls: IInputActionCollection2, IDisposable
                 {
                     ""name"": """",
                     ""id"": ""d97c06ca-c0c8-430e-83f2-6f839d62c95a"",
-                    ""path"": ""<Keyboard>/e"",
+                    ""path"": ""<Keyboard>/q"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
